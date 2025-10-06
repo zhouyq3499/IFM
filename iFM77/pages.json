@@ -1,0 +1,39 @@
+{
+  "pages": [
+    // 首页
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "iFM 首页"
+      }
+    },
+    // 播放页
+    {
+      "path": "pages/player/player",
+      "style": {
+        "navigationBarTitleText": "播放"
+      }
+    },
+    // 评论页
+    {
+      "path": "pages/comment/comment",
+      "style": {
+        "navigationBarTitleText": "评论区"
+      }
+    },
+    // 个人中心
+    {
+      "path": "pages/profile/profile",
+      "style": {
+        "navigationBarTitleText": "个人中心"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "uni-app",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8"
+  },
+  "uniIdRouter": {}
+}
